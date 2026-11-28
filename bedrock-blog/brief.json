@@ -1,0 +1,4 @@
+{
+  "topic": "Measure time to an accepted LLM answer",
+  "source_notes": "The vLLM benchmark guide defines time to first token at the client and reports serving metrics for output timing: https://docs.vllm.ai/en/stable/benchmarking/cli/ . For a hypothetical application, count time from sending the request until the first answer passes a fixed quality check. Label any latency figures as synthetic. An answer that fails validation can trigger a retry, so record both the time to completed model output and the time until application validation passes."
+}
