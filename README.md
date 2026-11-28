@@ -7,14 +7,14 @@ A collection of companion code for [FullStack Pioneer](https://fullstackpioneer.
 ### [Build an AI-powered blog with Amazon Bedrock and Terraform](https://fullstackpioneer.com/articles/build-an-ai-powered-blog/)
 
 - [Bedrock and Terraform project](bedrock-blog/README.md) — Generate a private Markdown draft on AWS.
-- [Offline CI replay](review-revision-replay.mjs) — Check which article revision passed CI locally without an AWS account.
+- [Offline CI replay](bedrock-blog/review-revision-replay.mjs) — Check which article revision passed CI locally without an AWS account.
 
 #### Run the offline replay
 
 Run the replay with Node.js 24. It uses synthetic commit IDs.
 
 ```sh
-node review-revision-replay.mjs
+node bedrock-blog/review-revision-replay.mjs
 ```
 
 The replay starts a build for revision A, moves the pull request to B, and delivers A's result late. It also checks duplicate delivery and a build that checked out a different commit. The final line confirms that B has a passing check after a build actually resolves and passes B.
